@@ -29,32 +29,32 @@
   <div id="bg-overlay" class="fixed inset-0 z-0 pointer-events-none transition-all duration-300"></div>
 
   <!-- Top Minimal Status Bar (Auto-hides in Presentation Mode) -->
-  <header id="top-bar" class="fixed top-3 left-1/2 -translate-x-1/2 z-40 flex items-center gap-2 px-4 py-2 rounded-2xl shadow-lg backdrop-blur-md border transition-all duration-300">
-    <div class="flex items-center gap-2 pr-3 border-r border-current/15">
-      <span class="inline-flex h-2.5 w-2.5 rounded-full bg-emerald-500"></span>
+  <header id="top-bar" class="fixed top-3 left-1/2 -translate-x-1/2 z-40 w-max max-w-[96vw] whitespace-nowrap flex items-center gap-2 px-4 py-2 rounded-2xl shadow-lg backdrop-blur-md border transition-all duration-300">
+    <div class="flex items-center gap-2 pr-3 border-r border-current/15 shrink-0">
+      <span class="inline-flex h-2.5 w-2.5 rounded-full bg-emerald-500 shrink-0"></span>
       <span class="font-bold text-sm tracking-tight">클래스보드</span>
     </div>
 
     <!-- Preset Selector -->
-    <div class="flex items-center gap-1.5">
+    <div class="flex items-center gap-1.5 shrink-0">
       <select id="preset-select" title="화면 프리셋 선택" class="text-sm font-semibold rounded-lg px-2.5 py-1 bg-transparent border border-current/20 focus:outline-none cursor-pointer">
       </select>
-      <button id="btn-preset-manage" title="프리셋 관리" class="p-1.5 rounded-lg hover:bg-current/10 transition text-sm" aria-label="프리셋 관리">
+      <button id="btn-preset-manage" title="프리셋 관리" class="p-1.5 rounded-lg hover:bg-current/10 transition text-sm shrink-0" aria-label="프리셋 관리">
         <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 6v6m0 0v6m0-6h6m-6 0H6"/></svg>
       </button>
     </div>
 
-    <button id="btn-tile-widgets" class="flex items-center gap-1 px-2.5 py-1 rounded-lg hover:bg-current/10 transition text-sm font-medium" title="열린 위젯 바둑판 자동 정렬">
-      <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 5a1 1 0 011-1h4a1 1 0 011 1v4a1 1 0 01-1 1H5a1 1 0 01-1-1V5zM14 5a1 1 0 011-1h4a1 1 0 011 1v4a1 1 0 01-1 1h-4a1 1 0 01-1-1V5zM4 15a1 1 0 011-1h4a1 1 0 011 1v4a1 1 0 01-1 1H5a1 1 0 01-1-1v-4zM14 15a1 1 0 011-1h4a1 1 0 011 1v4a1 1 0 01-1 1h-4a1 1 0 01-1-1v-4z"/></svg>
+    <button id="btn-tile-widgets" class="flex items-center gap-1.5 px-2.5 py-1 rounded-lg hover:bg-current/10 transition text-sm font-medium shrink-0 whitespace-nowrap" title="열린 위젯 바둑판 자동 정렬">
+      <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 5a1 1 0 011-1h4a1 1 0 011 1v4a1 1 0 01-1 1H5a1 1 0 01-1-1V5zM14 5a1 1 0 011-1h4a1 1 0 011 1v4a1 1 0 01-1 1h-4a1 1 0 01-1-1V5zM4 15a1 1 0 011-1h4a1 1 0 011 1v4a1 1 0 01-1 1H5a1 1 0 01-1-1v-4zM14 15a1 1 0 011-1h4a1 1 0 011 1v4a1 1 0 01-1 1h-4a1 1 0 01-1-1v-4z"/></svg>
       <span>정렬</span>
     </button>
 
-    <div class="relative">
-      <button id="btn-organizer" class="flex items-center gap-1.5 px-2.5 py-1 rounded-lg hover:bg-current/10 transition text-sm font-medium" title="열린 위젯 목록 및 화면 정리">
+    <div class="relative shrink-0">
+      <button id="btn-organizer" class="flex items-center gap-1.5 px-2.5 py-1 rounded-lg hover:bg-current/10 transition text-sm font-medium whitespace-nowrap" title="열린 위젯 목록 및 화면 정리">
         <span>위젯</span>
         <span id="widget-count-badge" class="text-xs px-1.5 py-0.5 rounded-full bg-indigo-500/15 text-indigo-500 font-bold">0</span>
       </button>
-      <div id="organizer-popover" class="hidden absolute right-0 top-full mt-2 w-72 rounded-2xl shadow-2xl border p-3 backdrop-blur-xl z-50">
+      <div id="organizer-popover" class="hidden absolute right-0 top-full mt-2 w-72 rounded-2xl shadow-2xl border p-3 backdrop-blur-xl z-50 whitespace-normal">
         <div class="grid grid-cols-2 gap-1.5 pb-2.5 border-b border-current/15 text-xs font-bold">
           <button id="btn-org-tile" class="px-2.5 py-1.5 rounded-lg bg-indigo-600 text-white hover:bg-indigo-700 transition">바둑판 정렬</button>
           <button id="btn-org-clear" class="px-2.5 py-1.5 rounded-lg bg-rose-500/15 text-rose-500 hover:bg-rose-500/25 transition">모두 닫기</button>
@@ -65,35 +65,35 @@
       </div>
     </div>
 
-    <div class="h-4 w-px bg-current/15 mx-1"></div>
+    <div class="h-4 w-px bg-current/15 mx-1 shrink-0"></div>
 
     <!-- Quick Controls -->
-    <button id="btn-roster" class="flex items-center gap-1.5 px-2.5 py-1 rounded-lg hover:bg-current/10 transition text-sm font-medium" title="학급 명단 관리">
-      <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+    <button id="btn-roster" class="flex items-center gap-1.5 px-2.5 py-1 rounded-lg hover:bg-current/10 transition text-sm font-medium shrink-0 whitespace-nowrap" title="학급 명단 관리">
+      <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
       <span>명단</span>
       <span id="roster-count-badge" class="text-xs px-1.5 py-0.5 rounded-full bg-current/10 font-bold">0</span>
     </button>
 
-    <button id="btn-background" class="flex items-center gap-1.5 px-2.5 py-1 rounded-lg hover:bg-current/10 transition text-sm font-medium" title="배경 및 테마 설정">
-      <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
+    <button id="btn-background" class="flex items-center gap-1.5 px-2.5 py-1 rounded-lg hover:bg-current/10 transition text-sm font-medium shrink-0 whitespace-nowrap" title="배경 및 테마 설정">
+      <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
       <span>배경·테마</span>
     </button>
 
-    <button id="btn-theme-toggle" class="p-1.5 rounded-lg hover:bg-current/10 transition" title="라이트/다크 모드 전환">
+    <button id="btn-theme-toggle" class="p-1.5 rounded-lg hover:bg-current/10 transition shrink-0" title="라이트/다크 모드 전환">
       <svg id="icon-sun" class="w-4 h-4 hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z"/></svg>
       <svg id="icon-moon" class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z"/></svg>
     </button>
 
-    <button id="btn-sound-toggle" class="p-1.5 rounded-lg hover:bg-current/10 transition" title="효과음 켜기/끄기">
+    <button id="btn-sound-toggle" class="p-1.5 rounded-lg hover:bg-current/10 transition shrink-0" title="효과음 켜기/끄기">
       <svg id="icon-sound-on" class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15.536 8.464a5 5 0 010 7.072m2.828-9.9a9 9 0 010 12.728M5.586 15H4a1 1 0 01-1-1v-4a1 1 0 011-1h1.586l4.707-4.707C10.923 3.663 12 4.109 12 5v14c0 .891-1.077 1.337-1.707.707L5.586 15z"/></svg>
       <svg id="icon-sound-off" class="w-4 h-4 hidden text-rose-500" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5.586 15H4a1 1 0 01-1-1v-4a1 1 0 011-1h1.586l4.707-4.707C10.923 3.663 12 4.109 12 5v14c0 .891-1.077 1.337-1.707.707L5.586 15zM17 14l2-2m0 0l2-2m-2 2l-2-2m2 2l2 2"/></svg>
     </button>
 
-    <button id="btn-fullscreen" class="p-1.5 rounded-lg hover:bg-current/10 transition" title="전체 화면 (F11)">
+    <button id="btn-fullscreen" class="p-1.5 rounded-lg hover:bg-current/10 transition shrink-0" title="전체 화면 (F11)">
       <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 8V4m0 0h4M4 4l5 5m11-1V4m0 0h-4m4 0l-5 5M4 16v4m0 0h4m-4 0l5-5m11 5l-5-5m5 5v-4m0 4h-4"/></svg>
     </button>
 
-    <button id="btn-mode-toggle" class="ml-1 flex items-center gap-1.5 px-3 py-1 rounded-xl font-bold text-sm bg-indigo-600 text-white hover:bg-indigo-700 transition shadow-sm" title="수업(프레젠테이션) 모드로 전환">
+    <button id="btn-mode-toggle" class="ml-1 flex items-center gap-1.5 px-3 py-1 rounded-xl font-bold text-sm bg-indigo-600 text-white hover:bg-indigo-700 transition shadow-sm shrink-0 whitespace-nowrap" title="수업(프레젠테이션) 모드로 전환">
       <span id="mode-label">수업 모드</span>
     </button>
   </header>
